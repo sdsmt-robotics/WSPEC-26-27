@@ -1,0 +1,99 @@
+(footprint "Untitled"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -5 -5.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6f9eca21-46ab-42dd-8273-eb8145885995")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d31e26d8-4454-4a8e-8330-6b3bcc3c8258")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae1d6bc1-6029-42ff-96b1-85ab97073456")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15b7a3c9-1157-4c78-91df-0f2c876617b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "50N03"
+		(at -5 -4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "61e10f55-908e-4bdb-8254-e28bf165d738")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 5.8 6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "be3b2980-2f94-4890-b04c-42688b83ae11")
+	)
+	(pad "2" thru_hole roundrect
+		(at -2.275 6.55)
+		(size 1.5 2.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "1ac4eafe-f265-4288-aef2-a4cf321d8e5d")
+	)
+	(pad "3" thru_hole roundrect
+		(at 2.275 6.5)
+		(size 1.5 2.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "1b78c63e-1459-4d1a-9596-6cb06d243c36")
+	)
+	(embedded_fonts no)
+)

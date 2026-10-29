@@ -3362,7 +3362,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "4.7u"
 			(at 74.93 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
