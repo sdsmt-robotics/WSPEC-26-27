@@ -4546,7 +4546,7 @@
 		(uuid "1042ebc7-f76c-4421-9a26-5ce2e22d1f9e")
 	)
 	(rectangle
-		(start 13.97 149.86)
+		(start 13.97 170.18)
 		(end 69.85 195.58)
 		(stroke
 			(width 0)
@@ -4558,8 +4558,8 @@
 		(uuid "27076a62-ae2c-49dc-b9b7-882651160d3b")
 	)
 	(rectangle
-		(start 92.71 78.74)
-		(end 127 106.68)
+		(start 92.71 69.85)
+		(end 127 97.79)
 		(stroke
 			(width 0)
 			(type default)
@@ -4582,8 +4582,8 @@
 		(uuid "7472a6aa-412b-475c-9856-6eeeeb03c97e")
 	)
 	(rectangle
-		(start 93.98 115.57)
-		(end 120.65 137.16)
+		(start 147.32 116.84)
+		(end 173.99 138.43)
 		(stroke
 			(width 0)
 			(type default)
@@ -4594,7 +4594,7 @@
 		(uuid "99376357-fefd-4f15-bdf6-95ebd7a4796a")
 	)
 	(rectangle
-		(start 143.51 11.43)
+		(start 208.28 11.43)
 		(end 284.48 113.03)
 		(stroke
 			(width 0)
@@ -4663,7 +4663,7 @@
 	)
 	(text "Battery Connector"
 		(exclude_from_sim no)
-		(at 102.87 135.636 0)
+		(at 156.21 136.906 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4693,7 +4693,7 @@
 	)
 	(text "Control Board Connector"
 		(exclude_from_sim no)
-		(at 106.172 104.902 0)
+		(at 106.172 96.012 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4713,7 +4713,7 @@
 	)
 	(text "Motor Enables"
 		(exclude_from_sim no)
-		(at 151.384 110.998 0)
+		(at 223.52 109.474 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4723,7 +4723,7 @@
 	)
 	(text ""
 		(exclude_from_sim no)
-		(at 95.758 78.994 0)
+		(at 95.758 70.104 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4732,28 +4732,10 @@
 		(uuid "c2411e6c-3b68-4c34-850a-f65a527ecc50")
 	)
 	(junction
-		(at 180.34 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01d2475a-7c2c-441a-8275-2463d2c3b221")
-	)
-	(junction
-		(at 162.56 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0428179b-863f-409f-9f9b-ea6625c3ad59")
-	)
-	(junction
 		(at 226.06 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "127be895-6aee-4dc0-b7c6-0009b94f99c4")
-	)
-	(junction
-		(at 207.01 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1461d2fe-19ee-40ab-8d62-7623183cc7a4")
 	)
 	(junction
 		(at 227.33 132.08)
@@ -4766,12 +4748,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a6d3aa3-436a-4c2d-8df1-962528e5e837")
-	)
-	(junction
-		(at 207.01 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1bc29924-7b64-415b-a412-72d0c49d85cb")
 	)
 	(junction
 		(at 276.86 30.48)
@@ -4790,18 +4766,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "242dc84c-b198-429b-ba8a-49436f555534")
-	)
-	(junction
-		(at 187.96 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2538ddd9-1755-4576-8f24-b97f698d237a")
-	)
-	(junction
-		(at 170.18 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2545a2e4-3d9e-447c-82c6-f12c96a7b956")
 	)
 	(junction
 		(at 259.08 77.47)
@@ -4828,24 +4792,6 @@
 		(uuid "294f4ca6-eeb6-4214-882b-e2b8b2948489")
 	)
 	(junction
-		(at 157.48 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2c189cae-4d35-4809-bc72-7ab5ef9290c1")
-	)
-	(junction
-		(at 187.96 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2dbdae2b-b06b-48d8-b82a-e6aae2f284da")
-	)
-	(junction
-		(at 182.88 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30613339-a0c9-44a3-8012-969246174943")
-	)
-	(junction
 		(at 186.69 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4856,12 +4802,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3089a3fe-490b-4c7c-99d6-85bb05ce8c00")
-	)
-	(junction
-		(at 170.18 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "322cb646-ba78-4e45-a58f-54b56a251cb2")
 	)
 	(junction
 		(at 226.06 74.93)
@@ -4876,34 +4816,10 @@
 		(uuid "329aa47d-eb45-45de-9f26-d127ba06112a")
 	)
 	(junction
-		(at 172.72 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3485c5ac-1028-4841-8229-6612d92f6495")
-	)
-	(junction
-		(at 154.94 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34c67287-996c-4819-a634-101a3355a5ef")
-	)
-	(junction
 		(at 260.35 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a47024d-2481-43f9-819d-16188fb607e3")
-	)
-	(junction
-		(at 170.18 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3baaae24-34f2-4b81-8cea-5d0e123f0870")
-	)
-	(junction
-		(at 209.55 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3ec61082-fe20-4e0f-88a9-c82a0fec6fe1")
 	)
 	(junction
 		(at 219.71 129.54)
@@ -4916,12 +4832,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e8ef47c-bcd8-4c4a-a814-51ba28576909")
-	)
-	(junction
-		(at 185.42 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4fda1c5e-8a38-46fc-b743-f35061dde143")
 	)
 	(junction
 		(at 100.33 186.69)
@@ -4942,34 +4852,16 @@
 		(uuid "56cc8a5d-d19b-48a6-9d38-08acebf91ac3")
 	)
 	(junction
-		(at 190.5 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57e0de44-8c0f-4b91-941b-d9d58273ceb6")
-	)
-	(junction
 		(at 242.57 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "589553fa-38c4-44f1-9847-d7977a36b9fc")
 	)
 	(junction
-		(at 177.8 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "59c2767c-e34e-419e-9871-07a6031a79cf")
-	)
-	(junction
 		(at 241.3 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a43b51d-3d80-44ec-a57f-0927085f1957")
-	)
-	(junction
-		(at 180.34 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "65e1f3a8-ae5c-458a-84a3-5e1e3fe66223")
 	)
 	(junction
 		(at 241.3 72.39)
@@ -4982,12 +4874,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7987bea1-69ee-4df4-bc48-c31e8d186d4d")
-	)
-	(junction
-		(at 180.34 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79d1a58c-317b-419b-a4ed-fbd1426f0746")
 	)
 	(junction
 		(at 275.59 77.47)
@@ -5020,12 +4906,6 @@
 		(uuid "84e70760-9150-48a2-9c61-d3500b4a9f61")
 	)
 	(junction
-		(at 190.5 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "886d43a7-c8a6-4cdd-94bb-440c7874e73f")
-	)
-	(junction
 		(at 259.08 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5036,12 +4916,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b7c5861-8600-4534-8176-5e19cab8124b")
-	)
-	(junction
-		(at 154.94 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c071e28-4537-4d8d-b8d5-ed6099223985")
 	)
 	(junction
 		(at 227.33 30.48)
@@ -5056,22 +4930,10 @@
 		(uuid "9ad3bd6c-1bd7-4603-80ad-a2258c605ffc")
 	)
 	(junction
-		(at 172.72 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f2f281f-6df7-40ce-b204-0cc6deee5958")
-	)
-	(junction
 		(at 262.89 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2605a55-1ce6-456b-a359-97183666ef93")
-	)
-	(junction
-		(at 165.1 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a6b41ba3-4458-4759-ba6c-1c01a5c6204b")
 	)
 	(junction
 		(at 241.3 80.01)
@@ -5080,34 +4942,10 @@
 		(uuid "abad273b-02a8-4d8e-99eb-45468ae11ca7")
 	)
 	(junction
-		(at 154.94 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b43de752-e615-41ae-be41-c5bf9c749b9b")
-	)
-	(junction
-		(at 187.96 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4ff0d04-e0ae-47c4-9123-b3bea841b47a")
-	)
-	(junction
-		(at 190.5 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b9665ae6-0aec-465b-bf9e-044b833c6fc9")
-	)
-	(junction
 		(at 260.35 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbbad3d7-b969-460f-8ee4-3fedbbae45bd")
-	)
-	(junction
-		(at 172.72 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c059b524-dbbe-42cd-bf0c-2a12c931dcbc")
 	)
 	(junction
 		(at 278.13 77.47)
@@ -5128,52 +4966,16 @@
 		(uuid "cadbfe94-6260-413c-b38d-4d5ffd5e3928")
 	)
 	(junction
-		(at 172.72 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cdedc5e4-7a9d-45b8-9399-d68ef6a17ed1")
-	)
-	(junction
-		(at 175.26 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cdf664c9-b710-4af8-b9db-f2fa1e15f4dc")
-	)
-	(junction
-		(at 157.48 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d207b8d0-4de8-4313-a6bd-ef6c8740f778")
-	)
-	(junction
-		(at 157.48 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d49dadb0-a5d7-49d9-b3d8-c657b3475359")
-	)
-	(junction
 		(at 246.38 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dcaf9a0a-6087-4c4d-a76f-cf2457758947")
 	)
 	(junction
-		(at 182.88 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dccfb8f1-5d08-4daa-b013-82732ab5c784")
-	)
-	(junction
 		(at 215.9 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de422d2a-8c4c-4d89-b502-225fbc9c148a")
-	)
-	(junction
-		(at 182.88 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5fe3433-4272-4853-8d46-8a32f7b17557")
 	)
 	(junction
 		(at 254 72.39)
@@ -5212,22 +5014,10 @@
 		(uuid "f296061c-e2c4-4012-a839-796a172650bb")
 	)
 	(junction
-		(at 204.47 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2bad7c0-9348-430b-86e5-007962b3bd91")
-	)
-	(junction
 		(at 234.95 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f39e864c-11f4-41d6-a4f1-5b18328d9575")
-	)
-	(junction
-		(at 170.18 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe940045-566f-4681-b5c1-2b897147f839")
 	)
 	(no_connect
 		(at 36.83 69.85)
@@ -5355,7 +5145,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 96.52) (xy 121.92 96.52)
+			(xy 109.22 87.63) (xy 121.92 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5375,16 +5165,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 72.39) (xy 191.77 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "018ed6a1-d6cc-44a1-91d5-8dcba12cae97")
-	)
-	(wire
-		(pts
 			(xy 234.95 33.02) (xy 234.95 30.48)
 		)
 		(stroke
@@ -5395,7 +5175,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 153.67) (xy 30.48 153.67)
+			(xy 38.1 176.53) (xy 30.48 176.53)
 		)
 		(stroke
 			(width 0)
@@ -5435,16 +5215,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 77.47) (xy 165.1 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a4c59f7-8884-4a14-a9c5-bb29e34ff046")
-	)
-	(wire
-		(pts
 			(xy 226.06 69.85) (xy 224.79 69.85)
 		)
 		(stroke
@@ -5452,26 +5222,6 @@
 			(type default)
 		)
 		(uuid "0cedca24-7ac6-435f-8161-7a1d0439111e")
-	)
-	(wire
-		(pts
-			(xy 157.48 74.93) (xy 157.48 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dde74cb-c6de-4274-b470-d504cedcdd33")
-	)
-	(wire
-		(pts
-			(xy 154.94 29.21) (xy 154.94 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f1fdbe3-12f1-41ea-b8e8-eae723a4837e")
 	)
 	(wire
 		(pts
@@ -5485,16 +5235,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 77.47) (xy 190.5 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1403e11a-142d-4d15-834c-41214a4a8b10")
-	)
-	(wire
-		(pts
 			(xy 246.38 80.01) (xy 251.46 80.01)
 		)
 		(stroke
@@ -5502,16 +5242,6 @@
 			(type default)
 		)
 		(uuid "140d9d16-d9d9-4b98-bb92-3df89c738ff4")
-	)
-	(wire
-		(pts
-			(xy 172.72 80.01) (xy 172.72 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "145323ff-0ec1-4973-8684-20e4223b3dfa")
 	)
 	(wire
 		(pts
@@ -5535,17 +5265,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 40.64) (xy 180.34 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "150458bc-7e44-4cbb-aa81-33e8c3cc3593")
-	)
-	(wire
-		(pts
-			(xy 106.68 129.54) (xy 113.03 129.54)
+			(xy 160.02 130.81) (xy 166.37 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5562,16 +5282,6 @@
 			(type default)
 		)
 		(uuid "18dcf44d-e920-4ace-a3bf-4514aeda4851")
-	)
-	(wire
-		(pts
-			(xy 157.48 72.39) (xy 157.48 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "195c18a3-56c9-4016-9369-9ee8dd2917b1")
 	)
 	(wire
 		(pts
@@ -5625,27 +5335,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 77.47) (xy 172.72 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2155a2c3-17bf-4e24-9cb7-fb2eb8cc8c35")
-	)
-	(wire
-		(pts
-			(xy 182.88 102.87) (xy 182.88 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23fc81bd-6a43-411a-be44-7b94d80c7595")
-	)
-	(wire
-		(pts
-			(xy 35.56 156.21) (xy 38.1 156.21)
+			(xy 35.56 179.07) (xy 38.1 179.07)
 		)
 		(stroke
 			(width 0)
@@ -5735,16 +5425,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 77.47) (xy 165.1 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c099023-56dc-4bca-baa6-4bbc841a6136")
-	)
-	(wire
-		(pts
 			(xy 259.08 77.47) (xy 259.08 80.01)
 		)
 		(stroke
@@ -5805,26 +5485,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 24.13) (xy 175.26 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33d039b7-c072-4f4b-8177-68495808551d")
-	)
-	(wire
-		(pts
-			(xy 170.18 29.21) (xy 162.56 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35369995-5b2b-445a-ab27-f1617f8701a1")
-	)
-	(wire
-		(pts
 			(xy 93.98 186.69) (xy 100.33 186.69)
 		)
 		(stroke
@@ -5832,16 +5492,6 @@
 			(type default)
 		)
 		(uuid "35a63ba1-3fb7-4967-9627-67e604cce4e1")
-	)
-	(wire
-		(pts
-			(xy 165.1 80.01) (xy 165.1 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36584247-ce90-401b-96fb-4339cd541a10")
 	)
 	(wire
 		(pts
@@ -5855,53 +5505,13 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 86.36) (xy 121.92 88.9)
+			(xy 121.92 77.47) (xy 121.92 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "37c5c73f-c08f-4cbc-8197-f10e594b7d5c")
-	)
-	(wire
-		(pts
-			(xy 199.39 85.09) (xy 199.39 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "396c7968-569b-43ac-82a2-2fa87abe2764")
-	)
-	(wire
-		(pts
-			(xy 187.96 29.21) (xy 187.96 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "397f4a12-6a96-45e3-b82c-2d38e64a66d9")
-	)
-	(wire
-		(pts
-			(xy 207.01 29.21) (xy 207.01 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39d460c6-fc05-4927-96d5-159cc865b6e3")
-	)
-	(wire
-		(pts
-			(xy 175.26 31.75) (xy 180.34 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a1886dd-f19a-4fbb-914e-420a0c7b652d")
 	)
 	(wire
 		(pts
@@ -5912,36 +5522,6 @@
 			(type default)
 		)
 		(uuid "3b1735c2-045e-45c9-a440-ebe99e8c2780")
-	)
-	(wire
-		(pts
-			(xy 170.18 26.67) (xy 170.18 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b461b66-e54e-468e-9fca-c65fc0b9a5a4")
-	)
-	(wire
-		(pts
-			(xy 154.94 24.13) (xy 154.94 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d8db568-11dd-4b8c-981f-6f2b55ffb9d4")
-	)
-	(wire
-		(pts
-			(xy 172.72 80.01) (xy 165.1 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d9dc89f-e188-496d-b7bb-e8c20cd38d37")
 	)
 	(wire
 		(pts
@@ -6025,43 +5605,13 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 127) (xy 115.57 125.73)
+			(xy 168.91 128.27) (xy 168.91 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4a8ab699-4847-4af6-b87d-54f9743c46ca")
-	)
-	(wire
-		(pts
-			(xy 209.55 77.47) (xy 209.55 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d8e257e-6601-439a-9fab-69c148ed55be")
-	)
-	(wire
-		(pts
-			(xy 170.18 31.75) (xy 170.18 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4db558c7-905d-4889-a8f1-d776ebaaaa5c")
-	)
-	(wire
-		(pts
-			(xy 210.82 74.93) (xy 210.82 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ec256e2-ff0d-4a62-b2e0-1778f2ae602a")
 	)
 	(wire
 		(pts
@@ -6105,7 +5655,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 163.83) (xy 30.48 163.83)
+			(xy 38.1 186.69) (xy 30.48 186.69)
 		)
 		(stroke
 			(width 0)
@@ -6135,36 +5685,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 69.85) (xy 156.21 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "523dd54c-64d3-44ff-8a21-0e6091dc72d9")
-	)
-	(wire
-		(pts
-			(xy 154.94 29.21) (xy 154.94 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52a31561-52bf-4477-a98b-2654b71e79e3")
-	)
-	(wire
-		(pts
-			(xy 208.28 26.67) (xy 208.28 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "536ada8a-adc7-40f6-a371-0de0a6c7e5b7")
-	)
-	(wire
-		(pts
 			(xy 241.3 80.01) (xy 241.3 77.47)
 		)
 		(stroke
@@ -6175,17 +5695,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 72.39) (xy 177.8 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54fa5bfd-7875-43bc-b8c6-7705f80e89bc")
-	)
-	(wire
-		(pts
-			(xy 109.22 93.98) (xy 116.84 93.98)
+			(xy 109.22 85.09) (xy 116.84 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6215,16 +5725,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 31.75) (xy 182.88 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fb1b32c-bcf7-4e7e-a0b2-3cace7e69faa")
-	)
-	(wire
-		(pts
 			(xy 241.3 74.93) (xy 241.3 72.39)
 		)
 		(stroke
@@ -6232,26 +5732,6 @@
 			(type default)
 		)
 		(uuid "604ee89d-dde6-4aaa-ab42-72c82f588124")
-	)
-	(wire
-		(pts
-			(xy 180.34 53.34) (xy 180.34 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61d1cd04-f45a-4350-8cf1-988f25f89f50")
-	)
-	(wire
-		(pts
-			(xy 190.5 72.39) (xy 190.5 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62175ff9-7b28-4130-b97a-ea47eea8cd42")
 	)
 	(wire
 		(pts
@@ -6275,16 +5755,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 80.01) (xy 185.42 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65a09754-2fd1-4f1c-b0c5-1aace4ce2c7a")
-	)
-	(wire
-		(pts
 			(xy 34.29 57.15) (xy 36.83 57.15)
 		)
 		(stroke
@@ -6292,16 +5762,6 @@
 			(type default)
 		)
 		(uuid "65c01945-4913-4834-b41c-cf69c5838c12")
-	)
-	(wire
-		(pts
-			(xy 38.1 173.99) (xy 30.48 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6603e3ef-7fba-489f-b589-b936c5e4bb2f")
 	)
 	(wire
 		(pts
@@ -6335,26 +5795,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 26.67) (xy 187.96 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a31a146-7aae-4b90-86c7-427a4863f442")
-	)
-	(wire
-		(pts
-			(xy 187.96 24.13) (xy 187.96 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a5d1fbc-e431-4cfc-a947-1c3988c4484b")
-	)
-	(wire
-		(pts
 			(xy 242.57 27.94) (xy 242.57 25.4)
 		)
 		(stroke
@@ -6362,26 +5802,6 @@
 			(type default)
 		)
 		(uuid "6b0ef71c-8d89-4be6-a609-5332b0e0f359")
-	)
-	(wire
-		(pts
-			(xy 182.88 90.17) (xy 182.88 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e70bc39-6729-439d-b09f-230879f05fa7")
-	)
-	(wire
-		(pts
-			(xy 170.18 31.75) (xy 162.56 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f8759cb-529b-4436-bde3-1946de53bf17")
 	)
 	(wire
 		(pts
@@ -6402,16 +5822,6 @@
 			(type default)
 		)
 		(uuid "7036c308-2924-48f0-9d46-796d066f4004")
-	)
-	(wire
-		(pts
-			(xy 36.83 176.53) (xy 38.1 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7056b008-bcc5-4a7f-8f93-88008488fa2d")
 	)
 	(wire
 		(pts
@@ -6455,16 +5865,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 24.13) (xy 182.88 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e3688b-44d5-4cda-a758-b16df24e1507")
-	)
-	(wire
-		(pts
 			(xy 227.33 137.16) (xy 219.71 137.16)
 		)
 		(stroke
@@ -6472,36 +5872,6 @@
 			(type default)
 		)
 		(uuid "731dfc8d-dca0-47ac-87e8-3e2827daaa07")
-	)
-	(wire
-		(pts
-			(xy 177.8 80.01) (xy 182.88 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73f6a0ba-3fef-44e5-90aa-7e46aafbecc7")
-	)
-	(wire
-		(pts
-			(xy 157.48 77.47) (xy 157.48 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "793e4a0c-664b-43c3-9a03-2fa164e62fbd")
-	)
-	(wire
-		(pts
-			(xy 148.59 41.91) (xy 180.34 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7aa9df40-1e8a-405c-b6b6-c82609b04fb4")
 	)
 	(wire
 		(pts
@@ -6525,26 +5895,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 184.15) (xy 30.48 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fa5defe-7eed-49d9-a58e-2e9c45f40aab")
-	)
-	(wire
-		(pts
-			(xy 196.85 41.91) (xy 180.34 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81af716d-ab50-4d2a-983f-f29c0e9e5329")
-	)
-	(wire
-		(pts
 			(xy 219.71 137.16) (xy 219.71 129.54)
 		)
 		(stroke
@@ -6565,7 +5915,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 88.9) (xy 121.92 88.9)
+			(xy 109.22 80.01) (xy 121.92 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6595,16 +5945,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 36.83) (xy 196.85 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89b2eb25-e7b1-420f-be66-511684c82476")
-	)
-	(wire
-		(pts
 			(xy 234.95 30.48) (xy 234.95 27.94)
 		)
 		(stroke
@@ -6615,23 +5955,13 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 91.44) (xy 116.84 91.44)
+			(xy 109.22 82.55) (xy 116.84 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8afa14da-e2d5-434c-a6a1-7fd1465877ca")
-	)
-	(wire
-		(pts
-			(xy 182.88 24.13) (xy 175.26 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b3cff95-eba4-4022-b975-c59ae8059076")
 	)
 	(wire
 		(pts
@@ -6652,16 +5982,6 @@
 			(type default)
 		)
 		(uuid "8d0579b2-e55b-46f2-9431-d9655740a42e")
-	)
-	(wire
-		(pts
-			(xy 190.5 74.93) (xy 190.5 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91f1a003-4123-4430-aaa4-622529fae499")
 	)
 	(wire
 		(pts
@@ -6695,26 +6015,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 74.93) (xy 165.1 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9404165b-d788-45a3-b92e-eda6bfb68e9b")
-	)
-	(wire
-		(pts
-			(xy 190.5 74.93) (xy 191.77 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95da4302-3bb9-4833-a43f-85367680cd09")
-	)
-	(wire
-		(pts
 			(xy 186.69 139.7) (xy 190.5 139.7)
 		)
 		(stroke
@@ -6742,16 +6042,6 @@
 			(type default)
 		)
 		(uuid "9966e2f0-4c2f-4546-b657-010803bfc477")
-	)
-	(wire
-		(pts
-			(xy 207.01 77.47) (xy 207.01 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "996fdc58-3cad-4321-85ab-de0c3022deec")
 	)
 	(wire
 		(pts
@@ -6785,26 +6075,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 72.39) (xy 185.42 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c230be0-7ff7-4895-ad78-0ce34c7c2362")
-	)
-	(wire
-		(pts
-			(xy 162.56 19.05) (xy 148.59 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9da6c3d9-0218-4020-8be7-fa3addd5742e")
-	)
-	(wire
-		(pts
 			(xy 241.3 72.39) (xy 246.38 72.39)
 		)
 		(stroke
@@ -6815,16 +6085,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 74.93) (xy 172.72 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f59ee26-55b3-46c4-b580-efbfa7c5cf8f")
-	)
-	(wire
-		(pts
 			(xy 254 72.39) (xy 246.38 72.39)
 		)
 		(stroke
@@ -6832,16 +6092,6 @@
 			(type default)
 		)
 		(uuid "a001c459-1e0d-4616-9c36-c5bbebda55e5")
-	)
-	(wire
-		(pts
-			(xy 148.59 19.05) (xy 148.59 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0691649-774a-4b51-af58-ae06d90b504a")
 	)
 	(wire
 		(pts
@@ -6882,36 +6132,6 @@
 			(type default)
 		)
 		(uuid "a981ba5d-682f-49f4-ae33-40d18d43b194")
-	)
-	(wire
-		(pts
-			(xy 162.56 31.75) (xy 162.56 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9987c84-ae62-4aa2-a39b-578f690eade0")
-	)
-	(wire
-		(pts
-			(xy 180.34 41.91) (xy 180.34 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aaae89b3-9669-4c9a-bd4f-8839e4e3370a")
-	)
-	(wire
-		(pts
-			(xy 199.39 90.17) (xy 182.88 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aca275d3-a028-4922-9a9e-6710a5dcd54e")
 	)
 	(wire
 		(pts
@@ -6995,27 +6215,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 186.69) (xy 38.1 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b59cae8b-2ccb-4792-8203-b75bf6246686")
-	)
-	(wire
-		(pts
-			(xy 209.55 77.47) (xy 210.82 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5c7872f-dde3-4181-864d-1d68bf4cc6f2")
-	)
-	(wire
-		(pts
-			(xy 35.56 166.37) (xy 38.1 166.37)
+			(xy 35.56 189.23) (xy 38.1 189.23)
 		)
 		(stroke
 			(width 0)
@@ -7045,26 +6245,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 80.01) (xy 191.77 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b76b4755-b62e-41fd-8d7d-32f302e41e40")
-	)
-	(wire
-		(pts
-			(xy 182.88 88.9) (xy 182.88 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9270a15-9926-47a9-b8d3-b5967eed83ae")
-	)
-	(wire
-		(pts
 			(xy 227.33 30.48) (xy 227.33 36.83)
 		)
 		(stroke
@@ -7085,16 +6265,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 21.59) (xy 153.67 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "baaf3568-4f14-4500-9227-f061387a5e1e")
-	)
-	(wire
-		(pts
 			(xy 227.33 134.62) (xy 227.33 132.08)
 		)
 		(stroke
@@ -7102,26 +6272,6 @@
 			(type default)
 		)
 		(uuid "bbf5d460-3a22-4d84-8540-45b930f71903")
-	)
-	(wire
-		(pts
-			(xy 170.18 26.67) (xy 162.56 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc9ca0b7-4539-4173-8801-d5cd1de2c8fc")
-	)
-	(wire
-		(pts
-			(xy 165.1 67.31) (xy 151.13 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be5f0c89-d219-4355-a15c-6dc454732436")
 	)
 	(wire
 		(pts
@@ -7135,7 +6285,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 127) (xy 115.57 127)
+			(xy 160.02 128.27) (xy 168.91 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7165,26 +6315,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 29.21) (xy 170.18 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6a1494d-8305-42d2-a4c9-02fade0a7a08")
-	)
-	(wire
-		(pts
-			(xy 207.01 74.93) (xy 207.01 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c71eb326-5a5f-4fc0-907e-c544650a156c")
-	)
-	(wire
-		(pts
 			(xy 262.89 152.4) (xy 270.51 152.4)
 		)
 		(stroke
@@ -7202,36 +6332,6 @@
 			(type default)
 		)
 		(uuid "ca1c5ecb-eed2-464b-90d2-c91e7f8c153e")
-	)
-	(wire
-		(pts
-			(xy 207.01 77.47) (xy 209.55 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca4d9c54-f18b-4fa6-8568-6b693a800b71")
-	)
-	(wire
-		(pts
-			(xy 187.96 29.21) (xy 189.23 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc007984-7547-4f21-8f18-f898948104e3")
-	)
-	(wire
-		(pts
-			(xy 204.47 29.21) (xy 207.01 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc0adc0a-56c4-4c3a-9ec0-b8e4f3b63b37")
 	)
 	(wire
 		(pts
@@ -7265,16 +6365,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 29.21) (xy 208.28 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0ac206c-41bc-42ca-9de5-d543742297c1")
-	)
-	(wire
-		(pts
 			(xy 215.9 121.92) (xy 207.01 121.92)
 		)
 		(stroke
@@ -7282,16 +6372,6 @@
 			(type default)
 		)
 		(uuid "d5c44107-274d-4a69-a53e-0e40e3d9fe03")
-	)
-	(wire
-		(pts
-			(xy 187.96 26.67) (xy 189.23 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9075e3c-a1d9-49df-a04a-c87b4d51939f")
 	)
 	(wire
 		(pts
@@ -7312,16 +6392,6 @@
 			(type default)
 		)
 		(uuid "dd2bb889-4f90-4058-a731-8539c96617fb")
-	)
-	(wire
-		(pts
-			(xy 157.48 77.47) (xy 157.48 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de0918df-113d-493d-9385-cfac925599b9")
 	)
 	(wire
 		(pts
@@ -7365,46 +6435,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 29.21) (xy 162.56 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2058dc8-1079-4b24-a33b-d72565f010b2")
-	)
-	(wire
-		(pts
-			(xy 180.34 31.75) (xy 180.34 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2679bb1-aca2-4c4e-817c-87803cf5e002")
-	)
-	(wire
-		(pts
-			(xy 204.47 26.67) (xy 204.47 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2fe8e5b-761e-43bd-9b9c-23740f1c37bd")
-	)
-	(wire
-		(pts
-			(xy 204.47 29.21) (xy 204.47 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e32a3634-a623-4758-b80c-2ae7320097c7")
-	)
-	(wire
-		(pts
 			(xy 219.71 90.17) (xy 251.46 90.17)
 		)
 		(stroke
@@ -7425,7 +6455,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 96.52) (xy 121.92 99.06)
+			(xy 121.92 87.63) (xy 121.92 90.17)
 		)
 		(stroke
 			(width 0)
@@ -7535,16 +6565,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 31.75) (xy 189.23 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2422f4a-5840-446b-ae01-73fff568390c")
-	)
-	(wire
-		(pts
 			(xy 193.04 134.62) (xy 193.04 137.16)
 		)
 		(stroke
@@ -7552,46 +6572,6 @@
 			(type default)
 		)
 		(uuid "f2cab9d5-3337-498b-adb3-1823047cc69c")
-	)
-	(wire
-		(pts
-			(xy 187.96 24.13) (xy 189.23 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2ef32ce-da14-45ba-afd7-d4df77800894")
-	)
-	(wire
-		(pts
-			(xy 190.5 77.47) (xy 191.77 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f435524b-f10c-4ff5-ac28-ad16f257824a")
-	)
-	(wire
-		(pts
-			(xy 154.94 26.67) (xy 154.94 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f47689b5-e42e-4c98-85b0-f19624dcf4ec")
-	)
-	(wire
-		(pts
-			(xy 182.88 80.01) (xy 182.88 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f51df63c-49f9-49b6-846d-08d39f3311ca")
 	)
 	(wire
 		(pts
@@ -7615,26 +6595,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 72.39) (xy 177.8 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f76c899a-171c-4263-bddc-92cd2bc26652")
-	)
-	(wire
-		(pts
-			(xy 151.13 90.17) (xy 182.88 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f90ccf20-a05f-4ed9-bf9a-38af86feb5d9")
-	)
-	(wire
-		(pts
 			(xy 64.77 26.67) (xy 64.77 17.78)
 		)
 		(stroke
@@ -7652,16 +6612,6 @@
 			(type default)
 		)
 		(uuid "fa798411-d238-4221-8c3e-7f8ce82e2266")
-	)
-	(wire
-		(pts
-			(xy 151.13 67.31) (xy 151.13 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fae3cfcd-3bc0-4cc9-b223-99caf4d9d246")
 	)
 	(wire
 		(pts
@@ -7734,7 +6684,7 @@
 		(uuid "131cc451-0866-4276-860f-dd004702e99b")
 	)
 	(label "SCL_out"
-		(at 116.84 91.44 0)
+		(at 116.84 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7743,28 +6693,8 @@
 		)
 		(uuid "1f7087b7-cdd6-4f95-a4d5-ee4d47fd2dec")
 	)
-	(label "Motors Measure"
-		(at 208.28 26.67 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "260ca713-7148-4f5e-a25c-3427bd7c818a")
-	)
-	(label "Motor_4_MOSFET"
-		(at 153.67 21.59 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2c2efca4-2bf9-483d-bd58-daf3ebcfb3da")
-	)
 	(label "SDA_out"
-		(at 116.84 93.98 0)
+		(at 116.84 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7783,46 +6713,6 @@
 		)
 		(uuid "398dd5d8-eb92-4050-8e51-93030487c532")
 	)
-	(label "Motor_3_MOSFET"
-		(at 156.21 69.85 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "47cf5070-dfa0-4c2b-bf4c-957273ad3a52")
-	)
-	(label "Mosfet_Enable"
-		(at 172.72 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "598dca54-9893-4dbb-a7a8-2561aa21e7e2")
-	)
-	(label "Motor_4_MOSFET"
-		(at 30.48 184.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5a9456c5-df83-46ba-bf1d-6d9cdfb048a9")
-	)
-	(label "Mosfet_Enable"
-		(at 175.26 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "69f5ec37-6ab1-4e35-b06c-dc874576f637")
-	)
 	(label "Motors Measure"
 		(at 280.67 27.94 90)
 		(effects
@@ -7832,16 +6722,6 @@
 			(justify left bottom)
 		)
 		(uuid "70508be7-43af-4d17-bcad-c957c896c047")
-	)
-	(label "Motor_3_MOSFET"
-		(at 30.48 173.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "740f0a0b-9643-4a88-842f-509e6ccc9eb9")
 	)
 	(label "Motors Measure"
 		(at 199.39 137.16 0)
@@ -7904,7 +6784,7 @@
 		(uuid "96b3ba31-c7e9-4a78-93c4-54ca97bb9db3")
 	)
 	(label "Motor_1_MOSFET"
-		(at 30.48 153.67 180)
+		(at 30.48 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7934,7 +6814,7 @@
 		(uuid "ccb00c05-7029-488f-9588-87e3efb41e29")
 	)
 	(label "Motor_2_MOSFET"
-		(at 30.48 163.83 180)
+		(at 30.48 186.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7952,16 +6832,6 @@
 			(justify right bottom)
 		)
 		(uuid "cfea12b4-68a0-47f2-b34f-228fdac2bbe6")
-	)
-	(label "Motors Measure"
-		(at 210.82 74.93 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3e38fa4-8c37-47c2-8b11-0a0f584e557f")
 	)
 	(label "Mosfet_Enable"
 		(at 243.84 97.79 180)
@@ -7985,7 +6855,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 115.57 125.73 0)
+		(at 168.91 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7996,7 +6866,7 @@
 		(fields_autoplaced yes)
 		(uuid "04acacff-58b7-44f6-acfa-1d3db6ab3696")
 		(property "Reference" "#PWR011"
-			(at 115.57 129.54 0)
+			(at 168.91 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8007,7 +6877,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 115.57 120.65 0)
+			(at 168.91 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8017,7 +6887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 125.73 0)
+			(at 168.91 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8028,7 +6898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 125.73 0)
+			(at 168.91 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8039,7 +6909,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 115.57 125.73 0)
+			(at 168.91 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8218,7 +7088,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 43.18 153.67 0)
+		(at 43.18 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8229,7 +7099,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c50519d-88a7-4c66-b675-7fa2943d18bd")
 		(property "Reference" "J1"
-			(at 45.72 153.6699 0)
+			(at 45.72 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8240,7 +7110,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 45.72 156.2099 0)
+			(at 45.72 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8250,8 +7120,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 43.18 153.67 0)
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+			(at 43.18 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8262,7 +7132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 153.67 0)
+			(at 43.18 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8273,7 +7143,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 43.18 153.67 0)
+			(at 43.18 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8332,7 +7202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "nfet:Untitled"
+		(property "Footprint" "BSS138:SOT95P240X111-3N"
 			(at 254 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8416,7 +7286,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 250.444 84.836 90)
 			(hide yes)
 			(show_name no)
@@ -8543,7 +7413,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 35.56 156.21 0)
+		(at 35.56 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8554,7 +7424,7 @@
 		(fields_autoplaced yes)
 		(uuid "19d20fb0-86f4-4ffd-81c7-6753b262f5d4")
 		(property "Reference" "#PWR03"
-			(at 35.56 162.56 0)
+			(at 35.56 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8565,7 +7435,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 161.29 0)
+			(at 35.56 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8575,7 +7445,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 156.21 0)
+			(at 35.56 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8586,7 +7456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 156.21 0)
+			(at 35.56 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8597,7 +7467,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 156.21 0)
+			(at 35.56 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8697,91 +7567,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 177.8 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f421be5-693c-4e8b-8e2f-b4da0917a479")
-		(property "Reference" "Q2"
-			(at 184.15 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Q_NMOS_GDS"
-			(at 184.15 50.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "nfet:Untitled"
-			(at 182.88 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "kicad-embed://1782723459946228.pdf"
-			(at 177.8 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, gate/drain/source"
-			(at 177.8 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ccc96fb6-5c3f-4ad3-8505-0bc020993956")
-		)
-		(pin "3"
-			(uuid "de61e192-c25c-481a-b772-d82a2a0317fc")
-		)
-		(pin "1"
-			(uuid "aeccdfc0-c142-499e-b877-c78f2a781df9")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 99.06 54.61 0)
 		(unit 1)
@@ -8860,8 +7645,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 207.01 35.56 0)
+		(lib_id "power:+3.3V")
+		(at 134.62 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8869,31 +7654,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "204ad00f-119d-4731-94ba-b9a0be11d4a4")
-		(property "Reference" "C11"
-			(at 211.836 34.29 0)
+		(fields_autoplaced yes)
+		(uuid "20f484f7-b30e-4cc9-892f-b9a123d5d0b1")
+		(property "Reference" "#PWR05"
+			(at 134.62 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 210.82 36.322 0)
+		(property "Value" "+3.3V"
+			(at 134.62 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 207.9752 39.37 0)
+			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8904,7 +7689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 35.56 0)
+			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8914,8 +7699,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 207.01 35.56 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8926,96 +7711,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "adcecb53-2afb-45e4-8ed2-b6322d66bfda")
-		)
-		(pin "2"
-			(uuid "3cbc4848-dc6a-4184-b41c-e4bd80e383e7")
+			(uuid "e943ba23-a302-46cb-93ba-2fe18d95f674")
 		)
 		(instances
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 182.88 27.94 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2282b2d2-e2cb-48ee-9ad8-edff06a50860")
-		(property "Reference" "R7"
-			(at 182.372 19.304 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 181.864 21.336 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.864 27.686 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 182.88 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d8ebdc25-2d8d-4e2f-810c-ddb49c58373b")
-		)
-		(pin "1"
-			(uuid "b8b640c0-8fc6-4e75-b035-4a74ba0cc103")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "R7")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -9094,295 +7795,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "AO4407A_8pinmosfet:AO4407A")
-		(at 165.1 74.93 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26620bc5-97cd-4072-9d8e-57174c8093e7")
-		(property "Reference" "Q6"
-			(at 164.846 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AO4407A"
-			(at 165.354 62.484 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Space_Elevator_PD_mosfet:pmosfet"
-			(at 149.86 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO4407A_AO4407A_C16072.html"
-			(at 147.32 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "AO4407A"
-			(at 165.1 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "AOS"
-			(at 144.78 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AO4407A"
-			(at 142.24 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C16072"
-			(at 139.7 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "8467bc1e-0548-4f8d-bcb0-978593ae76ae")
-		)
-		(pin "8"
-			(uuid "a600b476-0182-4d74-acf7-41a4aeef536c")
-		)
-		(pin "4"
-			(uuid "db4bb5c7-caa5-4626-8917-91c8b7ebb1a9")
-		)
-		(pin "1"
-			(uuid "024418ef-9e86-4322-b600-c16bb219c165")
-		)
-		(pin "7"
-			(uuid "2ddf6313-7e4d-4439-ae03-c98fed97ea0d")
-		)
-		(pin "6"
-			(uuid "4d5a38a3-e6b1-4e8a-a195-2e9670f78fb9")
-		)
-		(pin "3"
-			(uuid "6f2b0202-e273-4b6b-89ea-692ab997cfa0")
-		)
-		(pin "2"
-			(uuid "2fbac899-e5b4-4601-90ce-60fc718c7040")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "Q6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 177.8 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "282f997e-ca1c-4808-8803-77c4d4e15677")
-		(property "Reference" "C4"
-			(at 177.038 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 176.784 69.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 178.7652 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 177.8 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d91cf36-5d94-4903-8ed3-7d20c279c662")
-		)
-		(pin "2"
-			(uuid "8bca32c9-9ffe-451a-b960-73c5c7b859b7")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 209.55 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28ffc37d-7207-4a7c-b4d1-5224f5f81702")
-		(property "Reference" "#PWR036"
-			(at 209.55 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 209.55 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ada5ba86-7a67-461c-b686-edea7fe0b275")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -9586,214 +7998,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 207.01 39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32bff8a3-9445-4d12-b382-ebc127ed3383")
-		(property "Reference" "#PWR035"
-			(at 207.01 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 207.01 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 207.01 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 207.01 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 207.01 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ce0c39a4-f81c-41d1-8296-68671249264e")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "AO4407A_8pinmosfet:AO4407A")
-		(at 162.56 26.67 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34b87457-32b9-4c35-b70b-49a881b3ec93")
-		(property "Reference" "Q1"
-			(at 162.306 16.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AO4407A"
-			(at 162.814 14.224 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Space_Elevator_PD_mosfet:pmosfet"
-			(at 147.32 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO4407A_AO4407A_C16072.html"
-			(at 144.78 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "AO4407A"
-			(at 162.56 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "AOS"
-			(at 142.24 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AO4407A"
-			(at 139.7 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C16072"
-			(at 137.16 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "e482890b-f77f-4ef2-ba19-2cc5cdec0968")
-		)
-		(pin "8"
-			(uuid "014686c0-5a4b-492f-8f48-6a127b8c9b0c")
-		)
-		(pin "4"
-			(uuid "8bc1012a-669e-4939-aa57-ece8948441cf")
-		)
-		(pin "1"
-			(uuid "3783e109-045e-455e-a706-1e29e1ada7f1")
-		)
-		(pin "7"
-			(uuid "d1328083-d023-4774-aeb2-127663f0d4ca")
-		)
-		(pin "6"
-			(uuid "5adccb73-f74a-4abb-8082-1be647f61863")
-		)
-		(pin "3"
-			(uuid "d181303a-f201-4bc3-99cb-7af44b4c25fe")
-		)
-		(pin "2"
-			(uuid "cde8b095-1868-42ac-a213-ee0adfa0de12")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 186.69 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -9902,7 +8106,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D4.0mm"
 			(at 125.73 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9993,7 +8197,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 109.474 51.054 90)
 			(hide yes)
 			(show_name no)
@@ -10073,7 +8277,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 109.474 23.114 90)
 			(hide yes)
 			(show_name no)
@@ -10278,84 +8482,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 182.88 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "457df5e1-d471-4df6-8bc4-ddaf61937da7")
-		(property "Reference" "#PWR021"
-			(at 182.88 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3dc9b7c5-4be4-41bc-b4f4-733df9698a07")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 73.66 21.59 0)
 		(unit 1)
@@ -10388,7 +8514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 74.6252 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10438,7 +8564,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 43.18 163.83 0)
+		(at 43.18 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10449,7 +8575,7 @@
 		(fields_autoplaced yes)
 		(uuid "4b8d5ef3-52f5-4058-afcf-d767725f5870")
 		(property "Reference" "J2"
-			(at 45.72 163.8299 0)
+			(at 45.72 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10460,7 +8586,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 45.72 166.3699 0)
+			(at 45.72 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10470,8 +8596,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 43.18 163.83 0)
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+			(at 43.18 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10482,7 +8608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 163.83 0)
+			(at 43.18 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10493,7 +8619,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 43.18 163.83 0)
+			(at 43.18 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10551,7 +8677,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 252.984 75.946 90)
 			(hide yes)
 			(show_name no)
@@ -10600,84 +8726,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 36.83 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f8d1df5-f0c1-427a-bc46-59c16dc74572")
-		(property "Reference" "#PWR06"
-			(at 36.83 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 36.83 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 36.83 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6dfa6e0-b9b5-4003-98f1-87c9cdfde028")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 44.45 21.59 0)
 		(unit 1)
@@ -10710,7 +8758,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 45.4152 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10753,87 +8801,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 175.26 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "54c1cf3d-b47d-498f-813f-90c7732ceb25")
-		(property "Reference" "C1"
-			(at 174.498 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 174.244 21.336 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 176.2252 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 175.26 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d614e167-9114-4350-a58e-41f891bf29a0")
-		)
-		(pin "2"
-			(uuid "5703f13b-19d8-4369-b437-e13083181839")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -10951,7 +8918,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 220.726 125.984 90)
 			(hide yes)
 			(show_name no)
@@ -11033,7 +9000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "nfet:Untitled"
+		(property "Footprint" "BSS138:SOT95P240X111-3N"
 			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11086,7 +9053,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 104.14 91.44 0)
+		(at 104.14 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11097,7 +9064,7 @@
 		(fields_autoplaced yes)
 		(uuid "6093048d-04b0-4d28-90a5-dd2fdeb764f9")
 		(property "Reference" "J7"
-			(at 104.775 83.82 0)
+			(at 104.775 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11107,7 +9074,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 104.775 86.36 0)
+			(at 104.775 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11116,8 +9083,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 104.14 91.44 0)
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical"
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11128,7 +9095,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 91.44 0)
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11139,7 +9106,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 104.14 91.44 0)
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11203,7 +9170,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 207.9752 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -11253,7 +9220,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 99.06 0)
+		(at 121.92 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11264,7 +9231,7 @@
 		(fields_autoplaced yes)
 		(uuid "61386495-bc61-4908-8d5c-b0132c2124e8")
 		(property "Reference" "#PWR041"
-			(at 121.92 105.41 0)
+			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11275,7 +9242,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 104.14 0)
+			(at 121.92 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11285,7 +9252,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 99.06 0)
+			(at 121.92 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11296,7 +9263,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 99.06 0)
+			(at 121.92 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +9274,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 99.06 0)
+			(at 121.92 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11324,172 +9291,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "#PWR041")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GDS")
-		(at 180.34 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "61ac505b-4fa2-4e37-bf52-e92f3f69e4a2")
-		(property "Reference" "Q9"
-			(at 186.69 96.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Q_NMOS_GDS"
-			(at 186.69 99.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "nfet:Untitled"
-			(at 185.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "kicad-embed://1782723459946228.pdf"
-			(at 180.34 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, gate/drain/source"
-			(at 180.34 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "10d94c14-ef05-4cfb-90e2-8a70a5d096de")
-		)
-		(pin "3"
-			(uuid "b9d32309-d5eb-45a0-b455-3843c74d14c1")
-		)
-		(pin "1"
-			(uuid "3a0d3358-ed00-4fc5-bb78-a15914d9cbe7")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "Q9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 185.42 76.2 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6245b534-abca-42c3-adf2-8588a42dc079")
-		(property "Reference" "R13"
-			(at 184.912 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 184.404 69.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.404 75.946 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 185.42 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f3f08361-9a1b-459a-aa6c-ee26ae455b0d")
-		)
-		(pin "1"
-			(uuid "dd6053b9-efc0-44bb-ae95-03fe3fc4793e")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -11575,7 +9376,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 129.54 0)
+		(at 166.37 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11585,7 +9386,7 @@
 		(dnp no)
 		(uuid "64e439dc-3d6f-457c-a378-7d19268f53d8")
 		(property "Reference" "#PWR09"
-			(at 113.03 135.89 0)
+			(at 166.37 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11596,7 +9397,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.792 134.366 0)
+			(at 167.132 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11606,7 +9407,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 129.54 0)
+			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11617,7 +9418,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 129.54 0)
+			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11628,7 +9429,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 129.54 0)
+			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11760,7 +9561,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D4.0mm"
 			(at 125.73 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11898,220 +9699,8 @@
 		)
 	)
 	(symbol
-		(lib_id "AO4407A_8pinmosfet:AO4407A")
-		(at 199.39 77.47 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ff2cee2-247d-4fbd-94ec-0152d099dd54")
-		(property "Reference" "Q12"
-			(at 199.39 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AO4407A"
-			(at 199.39 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Space_Elevator_PD_mosfet:pmosfet"
-			(at 214.63 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO4407A_AO4407A_C16072.html"
-			(at 217.17 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "AO4407A"
-			(at 199.39 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "AOS"
-			(at 219.71 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AO4407A"
-			(at 222.25 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C16072"
-			(at 224.79 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "f1a8fec5-3d05-451f-9cd2-0eeef1378e26")
-		)
-		(pin "8"
-			(uuid "0b60c553-d315-4490-a52d-6b8e34eb7344")
-		)
-		(pin "4"
-			(uuid "7e424005-5304-4856-b57b-b2924be17812")
-		)
-		(pin "1"
-			(uuid "56755773-e683-40b7-96fe-82e84e303508")
-		)
-		(pin "7"
-			(uuid "d97ef06c-1a60-4efc-b1a6-22d8cc0cdf4b")
-		)
-		(pin "6"
-			(uuid "a0b8c291-74ce-47f5-aa1f-a36780f2b3e2")
-		)
-		(pin "3"
-			(uuid "2b5951b9-99c2-497a-a991-4e7344d50df1")
-		)
-		(pin "2"
-			(uuid "8f4173c5-2fb6-43cd-a370-3271212de409")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "Q12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 180.34 36.83 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "70edb111-9c29-4b48-b692-246d6c2032af")
-		(property "Reference" "R6"
-			(at 184.15 36.322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10"
-			(at 184.15 38.862 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.324 36.576 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 180.34 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0e2ee2b6-d414-4a28-9088-c3f8a6042b1e")
-		)
-		(pin "1"
-			(uuid "5e3ca4d3-f196-4134-8158-a03ddb2e6566")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
-		(at 121.92 86.36 0)
+		(at 121.92 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12121,7 +9710,7 @@
 		(dnp no)
 		(uuid "7156c1f7-71cf-441f-9752-6ae7723c9a8a")
 		(property "Reference" "#PWR040"
-			(at 121.92 90.17 0)
+			(at 121.92 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12132,7 +9721,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 121.666 81.788 0)
+			(at 121.666 72.898 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12142,7 +9731,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 86.36 0)
+			(at 121.92 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12153,7 +9742,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 86.36 0)
+			(at 121.92 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12164,7 +9753,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 121.92 86.36 0)
+			(at 121.92 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12374,7 +9963,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 247.3452 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12502,7 +10091,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 35.56 166.37 0)
+		(at 35.56 189.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12513,7 +10102,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e809f7a-e93b-47f6-9348-f52a376f0fa9")
 		(property "Reference" "#PWR04"
-			(at 35.56 172.72 0)
+			(at 35.56 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12524,7 +10113,8 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 171.45 0)
+			(at 35.56 194.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12534,7 +10124,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 166.37 0)
+			(at 35.56 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12545,7 +10135,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 166.37 0)
+			(at 35.56 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12556,7 +10146,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 166.37 0)
+			(at 35.56 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12690,7 +10280,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 222.504 150.876 90)
 			(hide yes)
 			(show_name no)
@@ -12771,7 +10361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 263.8552 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12814,87 +10404,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 209.55 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "86d71cea-c03e-42cc-8633-8e3e6d277c10")
-		(property "Reference" "C12"
-			(at 202.946 84.328 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 203.708 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.5152 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 209.55 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d44506dc-7091-4ee0-9828-d133a4a14189")
-		)
-		(pin "2"
-			(uuid "ccbd357c-ac56-4646-b592-c127aaf2010f")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -12980,7 +10489,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 101.6 127 0)
+		(at 154.94 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12990,7 +10499,7 @@
 		(dnp no)
 		(uuid "8961d95f-4709-4522-a23c-0197f31f57f2")
 		(property "Reference" "J5"
-			(at 102.235 121.92 0)
+			(at 155.575 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13000,7 +10509,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 102.235 124.46 0)
+			(at 155.575 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13009,8 +10518,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 101.6 127 0)
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+			(at 154.94 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13021,7 +10530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 127 0)
+			(at 154.94 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13032,7 +10541,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 101.6 127 0)
+			(at 154.94 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13189,84 +10698,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 36.83 176.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8bb672c9-c24b-4056-966b-46c57fb9827a")
-		(property "Reference" "#PWR05"
-			(at 36.83 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 36.83 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 36.83 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4bb655c8-efcb-4e3a-a151-86360d961b14")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 186.69 146.05 0)
 		(unit 1)
@@ -13299,7 +10730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 187.6552 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -13342,88 +10773,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 43.18 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91f8c8e3-df20-4bf8-af06-1530e8e1b29c")
-		(property "Reference" "J3"
-			(at 45.72 173.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x02"
-			(at 45.72 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 43.18 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4e508a0a-4170-4cf4-89a5-b9710980c998")
-		)
-		(pin "1"
-			(uuid "8a2c7d4e-c267-4072-8393-49cd2cc17bf3")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -13538,7 +10887,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D4.0mm"
 			(at 125.73 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13838,7 +11187,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 248.6152 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13887,84 +11236,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+BATT")
-		(at 134.62 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a436556f-57b9-4c48-aa8f-5ece9ff10e7b")
-		(property "Reference" "#PWR048"
-			(at 134.62 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+BATT"
-			(at 134.62 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 134.62 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22e60b5b-96cf-43f9-af38-19849f505421")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 123.19 182.88 0)
 		(unit 1)
@@ -13998,7 +11269,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 124.206 183.134 90)
 			(hide yes)
 			(show_name no)
@@ -14078,7 +11349,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 109.474 38.354 90)
 			(hide yes)
 			(show_name no)
@@ -14236,7 +11507,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 251.714 37.846 90)
 			(hide yes)
 			(show_name no)
@@ -14285,84 +11556,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 154.94 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7eeb75f-66f2-42b9-83f2-dfadf8e06b13")
-		(property "Reference" "#PWR018"
-			(at 154.94 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.94 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "963797ff-684c-4d4c-89c9-98dfb67a1fc0")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 207.01 153.67 0)
 		(unit 1)
@@ -14395,7 +11588,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 207.9752 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14444,137 +11637,6 @@
 		)
 	)
 	(symbol
-		(lib_id "AO4407A_8pinmosfet:AO4407A")
-		(at 196.85 29.21 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf43e5e5-b18a-4773-bfde-3dd5d4ea6d1b")
-		(property "Reference" "Q3"
-			(at 196.85 16.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AO4407A"
-			(at 196.85 19.05 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Space_Elevator_PD_mosfet:pmosfet"
-			(at 212.09 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO4407A_AO4407A_C16072.html"
-			(at 214.63 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "AO4407A"
-			(at 196.85 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "AOS"
-			(at 217.17 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AO4407A"
-			(at 219.71 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C16072"
-			(at 222.25 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "63f34de1-8960-403a-b689-7cc86cd49fe5")
-		)
-		(pin "8"
-			(uuid "2d01fb64-7a59-4682-88f1-7d965218dc69")
-		)
-		(pin "4"
-			(uuid "115183dd-c572-4a47-9a09-60e1545684dc")
-		)
-		(pin "1"
-			(uuid "bfc81ca9-7e10-464e-b56d-e76fcaebeec4")
-		)
-		(pin "7"
-			(uuid "4ac4349f-58c0-4ce5-9761-00bc6312227c")
-		)
-		(pin "6"
-			(uuid "818d5895-7ab7-48b4-a504-ef5f31a92486")
-		)
-		(pin "3"
-			(uuid "53e8834c-b01f-45e8-bbc7-9a62e803b3ff")
-		)
-		(pin "2"
-			(uuid "1daa513a-a6db-4c90-96e6-ab0ecd09fb48")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "INA219AIDR:INA219AIDR")
 		(at 245.11 139.7 0)
 		(unit 1)
@@ -14606,7 +11668,7 @@
 				)
 			)
 		)
-		(property "Footprint" "INA219AIDR:SOIC127P599X175-8N"
+		(property "Footprint" "INA219AIDR:D0008A_L"
 			(at 245.11 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -14668,84 +11730,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 180.34 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c467777d-edb4-437e-9ade-50249447655f")
-		(property "Reference" "#PWR019"
-			(at 180.34 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 180.34 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "63b7d617-8c39-4d42-9446-63817487fca7")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -15286,7 +12270,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 254.254 28.956 90)
 			(hide yes)
 			(show_name no)
@@ -15520,7 +12504,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_Shunt_Ohmite_LVK24"
 			(at 195.58 141.478 90)
 			(hide yes)
 			(show_name no)
@@ -15576,87 +12560,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 182.88 85.09 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e16364b0-2c4e-4834-9867-937aa6ae2262")
-		(property "Reference" "R11"
-			(at 186.69 84.582 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10"
-			(at 186.69 87.122 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.864 84.836 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 182.88 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4be903e3-9dcc-4b4b-8b04-0d864846c75e")
-		)
-		(pin "1"
-			(uuid "cb716005-850b-46d1-b601-8f790cf78472")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
 		(at 100.33 182.88 0)
 		(unit 1)
 		(body_style 1)
@@ -15689,7 +12592,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 101.346 183.134 90)
 			(hide yes)
 			(show_name no)
@@ -15770,7 +12673,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 279.0952 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -15897,88 +12800,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 43.18 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ee793015-6a0d-4aec-a5d4-c44776420f82")
-		(property "Reference" "J4"
-			(at 45.72 184.1499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x02"
-			(at 45.72 186.6899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 43.18 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c64fdc6e-0506-4865-90cb-6af565cba2db")
-		)
-		(pin "1"
-			(uuid "4e409781-f910-43bc-a46f-cb4169e3cdc9")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 279.4 36.83 0)
 		(unit 1)
@@ -16011,7 +12832,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 280.3652 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -16209,84 +13030,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 157.48 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff0b67d7-d234-4a29-9d71-b15246691f8a")
-		(property "Reference" "#PWR023"
-			(at 157.48 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 157.48 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5135734f-c7fc-4a1b-9898-6c16036a9f2a")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)
