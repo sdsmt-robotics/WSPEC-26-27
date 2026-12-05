@@ -13,6 +13,14 @@ const uint32_t SERIAL_BAUD = 115200;
 const int MAX_PACKET_SIZE = 64;
 const int QUEUE_SIZE = 8;
 
+const uint32_t PACKET_MAGIC = 0x52414E47;
+
+struct __attribute__((packed)) RangePacket
+{
+    uint32_t magic;
+    uint32_t seq;
+    uint32_t senderMillis;
+};
 // Structure for storing received packets
 struct ReceivedPacket
 {
@@ -57,7 +65,8 @@ void setup()
     // Initialize serial communication
     Serial.begin(SERIAL_BAUD);
     delay(500);
-
+    Serial.println("Receiver Tester v1.1");
+    
     // Configure ESP32 as a Wi-Fi station
     WiFi.mode(WIFI_STA);
     WiFi.disconnect();
@@ -71,9 +80,21 @@ void setup()
     }
 
     // Display receiver MAC address
-    Serial.print("Receiver MAC: ");
-    Serial.println(WiFi.macAddress());
+    uint8_t mac[6] = {};
 
+    esp_err_t result = esp_wifi_get_mac(WIFI_IF_STA, mac);
+
+    if (result == ESP_OK)
+    {
+        Serial.printf("Receiver MAC: %02X:%02X:%02X:%02X:%02X:%02X\n",
+                  mac[0], mac[1], mac[2],
+                  mac[3], mac[4], mac[5]);
+    }
+    else
+    {
+        Serial.print("MAC retrieval failed: ");
+        Serial.println(esp_err_to_name(result));
+    }
     // Initialize ESP-NOW
     if (esp_now_init() != ESP_OK)
     {
@@ -147,7 +168,25 @@ void loop()
         {
             Serial.println("Packet data truncated.");
         }
+        // Check for a range test packet
+        if (packet.length == sizeof(RangePacket))
+        {
+            RangePacket rangePacket;
 
+            memcpy(&rangePacket, packet.data, sizeof(RangePacket));
+
+            if (rangePacket.magic == PACKET_MAGIC)
+            {
+                Serial.println("Valid range test packet.");
+
+                Serial.print("Sequence: ");
+                Serial.println(rangePacket.seq);
+
+                Serial.print("Sender uptime: ");
+                Serial.print(rangePacket.senderMillis);
+                Serial.println(" ms");
+            }
+        }
         Serial.println("------------------------");
     }
 }
