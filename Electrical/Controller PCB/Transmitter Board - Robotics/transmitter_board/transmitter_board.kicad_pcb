@@ -9272,7 +9272,7 @@
 	(segment
 		(start 130.95 91.41)
 		(end 130.95 87.4)
-		(width 0.2)
+		(width 0.8)
 		(layer "F.Cu")
 		(net "Net-(BT1-+)")
 		(uuid "17cc5ab9-dbc9-4e7c-aeb0-4e96419195f0")
