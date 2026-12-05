@@ -5198,7 +5198,7 @@
 			)
 		)
 		(property "Value" "E Stop"
-			(at 5.21 4.425 0)
+			(at -0.05 3.6 0)
 			(layer "F.Fab")
 			(uuid "06a06b5e-8d7d-4c07-a046-1501309bd550")
 			(effects
@@ -5522,18 +5522,18 @@
 		(uuid "cf2dc971-baae-44ec-ba5c-4c0074a2e109")
 		(at 146.45 83.9)
 		(property "Reference" "L1"
-			(at -0.219 -0.76 0)
+			(at 0.35 -0.76 0)
 			(layer "F.SilkS")
 			(uuid "cbf8d0c8-100d-41c9-b65b-86e98de80abd")
 			(effects
 				(font
 					(size 0.393701 0.393701)
-					(thickness 0.15)
+					(thickness 0.098425)
 				)
 			)
 		)
 		(property "Value" "3.9µH"
-			(at -0.219 0.76 0)
+			(at 0.35 0.8 0)
 			(layer "F.Fab")
 			(uuid "387570d4-34c1-4eb0-a2bf-28bcd3119b88")
 			(effects
