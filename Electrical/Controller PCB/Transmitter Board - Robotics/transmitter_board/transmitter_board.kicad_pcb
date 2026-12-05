@@ -8211,14 +8211,14 @@
 		(style
 			(thickness 0.1)
 			(arrow_length 1.27)
-			(text_position_mode 0)
+			(text_position_mode 2)
 			(arrow_direction outward)
 			(extension_height 0.58642)
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
 		(gr_text "128.5"
-			(at 149.15 142.45 0)
+			(at 149.3 143.6 0)
 			(layer "Dwgs.User")
 			(uuid "5e19557e-a441-4f7e-9d76-80b707c2eae1")
 			(effects
@@ -8310,7 +8310,7 @@
 		(layer "Dwgs.User")
 		(uuid "cc0b2efd-3c01-48fa-9910-e573ff8be915")
 		(pts
-			(xy 82.4 28.9) (xy 82.4 142.2)
+			(xy 83.8 28.9) (xy 83.8 142.2)
 		)
 		(height 0)
 		(orientation 1)
@@ -8332,7 +8332,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "113.3"
-			(at 81.4 85.55 90)
+			(at 83.8 85.55 90)
 			(layer "Dwgs.User")
 			(uuid "cc0b2efd-3c01-48fa-9910-e573ff8be915")
 			(effects
