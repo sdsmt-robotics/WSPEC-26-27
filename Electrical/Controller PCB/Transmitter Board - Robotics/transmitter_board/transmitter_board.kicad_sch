@@ -3903,7 +3903,7 @@
 		(uuid "1a561569-36b1-4855-96ac-2074fb5d6c5b")
 	)
 	(label "JoyV"
-		(at 22.86 73.66 180)
+		(at 22.86 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3933,7 +3933,7 @@
 		(uuid "4b5a526f-ca36-4496-8ab0-18abe3b9af04")
 	)
 	(label "EnSwitch"
-		(at 22.86 78.74 180)
+		(at 22.86 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3963,7 +3963,7 @@
 		(uuid "8bdadb8e-4a11-49a9-9106-c8e110619a6c")
 	)
 	(label "EStop"
-		(at 22.86 81.28 180)
+		(at 22.86 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3983,7 +3983,7 @@
 		(uuid "b0de3c0d-1a36-4b57-9053-f6fbed7ae0ce")
 	)
 	(label "JoyH"
-		(at 22.86 71.12 180)
+		(at 22.86 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)

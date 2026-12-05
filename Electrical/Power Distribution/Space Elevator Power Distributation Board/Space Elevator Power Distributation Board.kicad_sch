@@ -4918,12 +4918,6 @@
 		(uuid "8b7c5861-8600-4534-8176-5e19cab8124b")
 	)
 	(junction
-		(at 227.33 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "96362c79-8234-49ba-a5fa-92d1966b673d")
-	)
-	(junction
 		(at 255.27 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4994,12 +4988,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e938d155-eaea-43e6-a0c1-b84fb6e260bf")
-	)
-	(junction
-		(at 226.06 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed68d5f5-f0cb-409b-98bc-3f810a79c2a0")
 	)
 	(junction
 		(at 251.46 90.17)
@@ -5975,16 +5963,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 77.47) (xy 226.06 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d0579b2-e55b-46f2-9431-d9655740a42e")
-	)
-	(wire
-		(pts
 			(xy 212.09 148.59) (xy 212.09 149.86)
 		)
 		(stroke
@@ -6242,16 +6220,6 @@
 			(type default)
 		)
 		(uuid "b6be06e7-eb10-47c7-bd0e-7cfdaa374583")
-	)
-	(wire
-		(pts
-			(xy 227.33 30.48) (xy 227.33 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b933c146-2e6b-419a-8fdb-a31459e3a565")
 	)
 	(wire
 		(pts
@@ -8327,84 +8295,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 226.06 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f739165-7dcb-49b3-91fc-9c6c582fa33d")
-		(property "Reference" "#PWR022"
-			(at 226.06 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 226.06 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d385b686-8263-47e7-8977-facb92b196fc")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 198.12 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -9083,7 +8973,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10518,7 +10408,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 154.94 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10941,84 +10831,6 @@
 			(project "Space Elevator Power Distributation Board"
 				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 227.33 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9b5ba526-e9c5-4e2c-b3a9-0933975ddc4c")
-		(property "Reference" "#PWR01"
-			(at 227.33 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 227.33 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 227.33 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d82bf63-1ed2-4f95-82d2-043e9295dec0")
-		)
-		(instances
-			(project "Space Elevator Power Distributation Board"
-				(path "/ff6d6d58-8856-42f8-bf62-671179e010d7"
-					(reference "#PWR01")
 					(unit 1)
 				)
 			)
