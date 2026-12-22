@@ -15795,7 +15795,7 @@
 		)
 	)
 	(gr_text "Top Button"
-		(at 161.5 61 0)
+		(at 168 61 0)
 		(layer "F.SilkS")
 		(uuid "cec2da7d-0b67-40d3-9276-cdb45c33f42a")
 		(effects
